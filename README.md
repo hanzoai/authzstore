@@ -2,6 +2,8 @@
 
 # authzstore
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/authzstore&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/authzstore&ref=main&action=edit)
+
 Hanzo's xorm-backed adapter for [hanzoai/authz](https://github.com/hanzoai/authz)
 policies. Implements both `persist.Adapter` and `persist.FilteredAdapter` on top
 of a caller-provided `*xorm.Engine`.
